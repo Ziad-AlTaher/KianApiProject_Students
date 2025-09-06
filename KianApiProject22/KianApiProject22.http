@@ -1,0 +1,6 @@
+@KianApiProject22_HostAddress = http://localhost:5016
+
+GET {{KianApiProject22_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
